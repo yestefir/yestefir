@@ -1,5 +1,4 @@
 <p align="center">
-   <img src="https://komarev.com/ghpvc/?username=yestefir&style=for-the-badge&color=blueviolet" />
   <a href="https://yestefir.com"><img src="./assets/header.svg" width="100%" alt="YESTEFIR — Backend. Infrastructure. Real-time. Visit yestefir.com" /></a>
 </p>
 
@@ -44,3 +43,4 @@ My focus: clear package boundaries, recoverable connections, and code that can g
 <p align="center">
   <sub>Explore the code. For project questions and bug reports, open an issue in the relevant repository.</sub>
 </p>
+   <img src="https://komarev.com/ghpvc/?username=yestefir&style=for-the-badge&color=blueviolet" />
